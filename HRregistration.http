@@ -1,0 +1,6 @@
+@HRregistration_HostAddress = http://localhost:5027
+
+GET {{HRregistration_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
